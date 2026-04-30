@@ -7,8 +7,7 @@
     "start": "webpack serve --mode development",
     "build": "webpack --mode production",
     "test": "jest --testPathIgnorePatterns=e2e --passWithNoTests",
-    "test:e2e": "jest --testPathPatterns=e2e",
-    "deploy": "gh-pages -d dist"
+    "test:e2e": "jest --testPathPatterns=e2e"
   },
   "repository": {
     "type": "git",
@@ -36,7 +35,6 @@
     "eslint": "^8.57.1",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-import": "^2.32.0",
-    "gh-pages": "^6.3.0",
     "html-webpack-plugin": "^5.6.7",
     "jest": "^30.3.0",
     "jest-environment-jsdom": "^30.3.0",
